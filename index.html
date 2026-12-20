@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registration Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+
+    <nav>
+      <ul class="navlinks">
+        <li>
+          <a href="">register</a>
+        </li>
+
+        <li>
+          <a href="./allstudents.html">students</a>
+        </li>
+      </ul>
+    </nav>
+
+  </header>
+  <form class="card">
+
+    <h2>Create Account</h2><br>
+    <p>Fill the form to register</p><br>
+
+    <label for="user_name">Full Name</label>
+    <input type="text" id="user_name" placeholder="Enter your name">
+    <br><br><br>
+    <label for="user_email">Email Address</label>
+    <input type="email" id="user_email" placeholder="Enter your email">
+    <br><br><br>
+    <label for="user_number">Phone Number</label>
+    <input type="tel" id="user_number" placeholder="Enter your phone number">
+    <br><br><br>
+    <button type="submit" id="btn">Submit</button>
+  </form>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="app.js"></script>
+</body>
+
+</html>
